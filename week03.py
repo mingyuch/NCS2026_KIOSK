@@ -18,12 +18,27 @@ import numpy as np
 #print(data1 * 5)
 #print(data1 > 14)
 
-items = [40, 7, 99, -3]
-print(np.sum(items))
-print(np.mean(items))
-print(np.max(items))
-print(np.min(items))
-print(np.median(items))
-print(np.var(items))
-print(np.std(items))
+#items = [40, 7, 99, -3]
+#print(np.sum(items))
+#print(np.mean(items))
+#print(np.max(items))
+#print(np.min(items))
+#print(np.median(items))
+#print(np.var(items))
+#print(np.std(items))
 
+
+import pandas as pd
+
+#items = {'a': [100, 80, 90],
+        #'b': [100, 80, 90],
+       #'c': [100, 80, 90]
+#}
+
+items = {
+        [100, 80, 90],
+        [100, 80, 90],
+        [100, 80, 90]
+}
+df_items = pd.DataFrame(items, index = [1, 2, 3], columns = [ "a", "b", "c"])
+print(df_items)
