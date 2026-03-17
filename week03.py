@@ -35,10 +35,23 @@ import pandas as pd
        #'c': [100, 80, 90]
 #}
 
-items = {
-        [100, 80, 90],
-        [100, 80, 90],
-        [100, 80, 90]
-}
-df_items = pd.DataFrame(items, index = [1, 2, 3], columns = [ "a", "b", "c"])
-print(df_items)
+#items = {
+#        [100, 80, 90],
+#        [100, 80, 90],
+#        [100, 80, 90]
+#}
+#df_items = pd.DataFrame(items, index = [1, 2, 3], columns = [ "a", "b", "c"])
+#print(df_items)
+
+import seaborn as sns
+
+mpg = sns.load_dataset("mpg")
+print(mpg.head(3))
+print(mpg.at[4, 'model_year'])
+#print(mpg.tail(3))
+#print(mpg.query('mpg>27.9'))
+#mpg_asc = mpg.sort_values('mpg')
+print(mpg.head(3))
+#print(mpg.iloc[:, [0, 1]])
+#print(mpg.iloc[2:5, [0, 1]])
+#print(mpg.loc[:, 'model_year':'origin']) #loc는 label기반
